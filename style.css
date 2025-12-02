@@ -1,0 +1,63 @@
+/* 1. Reset default browser margins */
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background: #f2f2f2;
+}
+
+/* 2. Calculator box */
+.calculator {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    width: 260px;
+}
+
+/* 3. Display input */
+#display {
+    width: 100%;
+    padding: 15px;
+    font-size: 24px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    text-align: right;
+    margin-bottom: 15px;
+}
+
+/* 4. Button grid layout */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* 5. Button style */
+.buttons button {
+    padding: 15px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #e0e0e0;
+    transition: 0.2s;
+}
+
+/* 6. Button hover effect */
+.buttons button:hover {
+    background: #d5d5d5;
+}
+
+/* 7. Equal (=) button special style */
+.buttons button:nth-child(20) {
+    background: #4caf50;
+    color: white;
+}
+
+.buttons button:nth-child(20):hover {
+    background: #45a049;
+}
